@@ -8,5 +8,5 @@ Utilizando a versão ^8.0 do PHP, o drive para o PDOSQLite já vem instalado, ba
 - No seu `php.ini`, habilite com: `extension=php_pdo_sqlite.dll`
 
 Pronto para codar!
-
+[Exemplo de uso SQLITE em PHP com PDO](https://github.com/isaacmsl/ezcommerce/wiki/Exemplo-de-uso-SQLITE-em-PHP-com-PDO)
  
