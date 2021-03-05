@@ -87,10 +87,7 @@ Não tem como deixar esses imports padrão para todos os testes? Tem sim.
         </testsuite>
     </testsuites>
 </phpunit>
-
+```
 - Execute o teste até passar. Pronto!
 
 Quer ver algo legal que dá para fazer? Clique aqui.
-
-04 de março de 2021, Isaac Lourenço, Santa Cruz - RN.
-```
