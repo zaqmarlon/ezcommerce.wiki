@@ -18,8 +18,6 @@ $url = "https://api.imgbb.com/1/upload?key=$key&image=https://rockcontent.com/br
 
 $ch = curl_init($url);
 
-$ch = curl_init($url);
-
 curl_setopt($ch, CURLOPT_POST, true);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
