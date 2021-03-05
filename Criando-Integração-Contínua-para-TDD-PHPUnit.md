@@ -21,5 +21,4 @@ jobs:
         with:
           bootstrap: vendor/autoload.php
           configuration: test/phpunit.xml
-          args: --coverage-text
 ```
