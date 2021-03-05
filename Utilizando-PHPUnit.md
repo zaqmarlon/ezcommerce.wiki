@@ -90,4 +90,4 @@ Não tem como deixar esses imports padrão para todos os testes? Tem sim.
 ```
 - Execute o teste até passar. Pronto!
 
-Quer ver algo legal que dá para fazer? Clique aqui.
+Quer ver algo legal que dá para fazer? [Clique aqui](https://github.com/isaacmsl/ezcommerce/wiki/Criando-conjunto-de-dados-para-testes-usando-PHPUnit).
