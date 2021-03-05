@@ -92,4 +92,4 @@ Não tem como deixar esses imports padrão para todos os testes? Tem sim.
 
 Quer ver algo legal que dá para fazer? [Clique aqui](https://github.com/isaacmsl/ezcommerce/wiki/Criando-conjunto-de-dados-para-testes-usando-PHPUnit)
 
-Veja a documentação do PHPUnit para se aprofundar mais: [Documentação PHPUnit](https://phpunit.de/getting-started/phpunit-9.html)
+Veja a documentação do PHPUnit para se aprofundar mais: [Documentação PHPUnit](https://phpunit.readthedocs.io/pt_BR/latest/installation.html)
