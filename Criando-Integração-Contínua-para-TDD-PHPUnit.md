@@ -1,5 +1,7 @@
 Sempre que um evento de push for identificado no repo, o Github vai rodar os testes do PHPUnit e vai informar se aquele push passou ou não.
 
+
+Adicionar `ci.yml` no dir de workflows.
 ```yml
 name: CI
 
