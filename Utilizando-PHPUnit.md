@@ -71,7 +71,7 @@ require_once dirname(__FILE__) . "/../vendor/autoload.php";
 
 Não tem como deixar esses imports padrão para todos os testes? Tem sim.
 
-- Crie o arquivo de configuração `phpunit.xml`
+- Crie o arquivo de configuração `phpunit.xml` na raíz do projeto
 ```xml
 <phpunit
     bootstrap="vendor/autoload.php"
