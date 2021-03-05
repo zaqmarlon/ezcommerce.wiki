@@ -1,1 +1,0 @@
-04 de março de 2021, Isaac Lourenço, Santa Cruz - RN.
