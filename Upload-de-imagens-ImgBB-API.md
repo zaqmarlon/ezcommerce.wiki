@@ -85,6 +85,7 @@ $data = array(
 // adiciona a imagem no corpo da requisição
 curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
 
+// executa a req, decodifica a resposta para formato json
 $result = json_decode(curl_exec($ch));
 
 echo $result->data->url;
