@@ -6,7 +6,7 @@ A API do ImgBB é bastante simples de usar, além de ser bastante rápida no upl
 
 _Como posso testá-la?_
 
-Ao criar uma conta em [Sign In - ImgBB], acesse [API](https://api.imgbb.com/) e lá você deverá reconhecer sua "API Key", ou seja, sua chave secreta para utilizar a API.
+Ao criar uma conta em [Create Account - ImgBB](https://imgbb.com/signup), acesse [API](https://api.imgbb.com/) e lá você deverá reconhecer sua "API Key", ou seja, sua chave secreta para utilizar a API.
 
 - Crie um script PHP contendo:
 ```php
