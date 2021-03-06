@@ -1,4 +1,4 @@
-Com intuito de não sobrecarregar a aplicação, podemos utilizar uma Interface de programação de aplicações (API) para solicitar que um serviço terceiro faça o upload de imagens e só nos retorne url's públicas das imagens.
+Com intuito de não sobrecarregar a aplicação, podemos utilizar uma Interface de programação de aplicações (API) que nos permita enviar as imagens e só nos retorne url's públicas das imagens.
 
 ## [API ImgBB](https://api.imgbb.com/)
 
