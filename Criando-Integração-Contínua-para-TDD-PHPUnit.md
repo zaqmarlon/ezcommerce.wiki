@@ -5,7 +5,7 @@ Adicionar `ci.yml` no dir de workflows.
 ```yml
 name: CI
 
-on: [push, pull request]
+on: [push, pull_request]
 
 jobs:
   build-test:
