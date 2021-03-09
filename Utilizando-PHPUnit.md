@@ -80,6 +80,7 @@ Não tem como deixar esses imports padrão para todos os testes? Tem sim.
     convertWarningsToExceptions="true"
     processIsolation="false"
     stopOnFailure="false"
+    cacheResult="false"
 >
     <testsuites>
         <testsuite name="Testes">
