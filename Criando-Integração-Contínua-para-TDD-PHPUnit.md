@@ -5,7 +5,7 @@ Adicionar `ci.yml` no dir de workflows.
 ```yml
 name: CI
 
-on: [push, pull_request]
+on: [push]
 
 jobs:
   build-test:
@@ -20,7 +20,7 @@ jobs:
         uses: php-actions/phpunit@v2
         with:
           bootstrap: vendor/autoload.php
-          configuration: test/phpunit.xml
+          configuration: phpunit.xml
 ```
 
 Para tal, o repo deve contar o um diretório chamado `test/` contendo todos os testes, além do arquivo de configuração `phpunit.xml`. O repo também deve contar o `vendor/autoload.php`
