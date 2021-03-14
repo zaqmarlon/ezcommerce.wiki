@@ -23,4 +23,4 @@ jobs:
           configuration: phpunit.xml
 ```
 
-Para tal, o repo deve contar o um diretório chamado `test/` contendo todos os testes, além do arquivo de configuração `phpunit.xml`. O repo também deve contar o `vendor/autoload.php`
+Para tal, o repo deve contar o um diretório chamado `test/` contendo todos os testes, além do arquivo de configuração `phpunit.xml` na raíz. O repo também deve contar o `vendor/autoload.php`
